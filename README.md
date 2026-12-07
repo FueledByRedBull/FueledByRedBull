@@ -82,6 +82,6 @@ Also on here:
   <a href="https://github.com/FueledByRedBull?tab=repositories"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-    <img src="assets/languages-light.svg" alt="Most used languages across my public repos: Rust 43.7%, Python 23.9%, C++ 14.5%, TypeScript 7.4%, GLSL 2.6%" width="100%">
+    <img src="assets/languages-light.svg" alt="Most used languages across my public repos: Rust 44.1%, Python 23.3%, C++ 13.9%, TypeScript 8.2%, GLSL 2.5%" width="100%">
   </picture></a>
 </p>
